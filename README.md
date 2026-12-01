@@ -160,3 +160,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Tauri for the cross-platform windowing solution
 - React for the frontend framework
 
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Building agents for a company? See [Agentic AI Solutions](https://aianytime.net/business/agentic-ai-solutions), or read [AI guardrails best practices](https://aianytime.net/blog/ai-guardrails-best-practices).
